@@ -67,6 +67,7 @@ jobs:
               || echo "PR already exists or could not be created."
           fi
 
+       using: 'node24'
       - name: Delete workflow runs
         uses: Mattraks/delete-workflow-runs@v2
         with:
